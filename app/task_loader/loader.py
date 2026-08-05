@@ -3,7 +3,7 @@ from pydantic import ValidationError
 
 from app.exceptions.task import TaskNotFoundError, TaskLoadError
 from app.models.task import Task, TaskPaths
-from app.utils.yaml import load_yaml_file
+from app.utils.file import load_yaml_file
 
 class TaskLoader:
 

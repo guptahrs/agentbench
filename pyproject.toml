@@ -1,2 +1,12 @@
 [tool.pytest.ini_options]
 pythonpath = ["."]
+
+[project]
+name = "agentbench"
+version = "0.1.0"
+
+[project.scripts]
+agentbench = "app.cli.main:main"
+
+[tool.setuptools]
+packages = ["app"]
